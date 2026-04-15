@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "UDLAP Auth",
+    "slug": "udlap-auth",
+    "version": "1.0.0",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTabletMode": true,
+      "bundleIdentifier": "com.udlap.auth"
+    },
+    "android": {
+      "package": "com.udlap.auth"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+export default {
+  primary: '#007AFF',
+  secondary: '#5AC8FA',
+  success: '#34C759',
+  warning: '#FF9500',
+  danger: '#FF3B30',
+  info: '#00C7FE',
+  light: '#F2F2F7',
+  dark: '#1C1C1E',
+  background: '#FFFFFF',
+  card: '#F9F9F9',
+  text: '#000000',
+  textSecondary: '#666666',
+  textTertiary: '#999999',
+  border: '#E5E5EA',
+  notification: '#FF3B30',
+};
